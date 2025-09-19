@@ -1,0 +1,31 @@
+{
+  "kind": "collectionType",
+  "collectionName": "sipinsurs",
+  "info": {
+    "singularName": "sipinsur",
+    "pluralName": "sipinsurs",
+    "displayName": "sipinsur"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "linkMap": {
+      "type": "string"
+    }
+  }
+}

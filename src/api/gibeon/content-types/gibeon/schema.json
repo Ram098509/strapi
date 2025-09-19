@@ -1,0 +1,31 @@
+{
+  "kind": "collectionType",
+  "collectionName": "gibeons",
+  "info": {
+    "singularName": "gibeon",
+    "pluralName": "gibeons",
+    "displayName": "gibeon"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "linkMap": {
+      "type": "string"
+    }
+  }
+}

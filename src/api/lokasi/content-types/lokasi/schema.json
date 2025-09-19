@@ -1,0 +1,25 @@
+{
+  "kind": "collectionType",
+  "collectionName": "lokasis",
+  "info": {
+    "singularName": "lokasi",
+    "pluralName": "lokasis",
+    "displayName": "home"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "kind": "collectionType",
+  "collectionName": "paropos",
+  "info": {
+    "singularName": "paropo",
+    "pluralName": "paropos",
+    "displayName": "paropo"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "linkMap": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "kind": "collectionType",
+  "collectionName": "galerys",
+  "info": {
+    "singularName": "galery",
+    "pluralName": "galerys",
+    "displayName": "galery"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}

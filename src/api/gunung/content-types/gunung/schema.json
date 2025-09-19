@@ -1,0 +1,31 @@
+{
+  "kind": "collectionType",
+  "collectionName": "gunungs",
+  "info": {
+    "singularName": "gunung",
+    "pluralName": "gunungs",
+    "displayName": "gunung"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "linkMap": {
+      "type": "string"
+    }
+  }
+}
